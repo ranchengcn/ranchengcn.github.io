@@ -2,7 +2,7 @@
 lang: en
 translation_key: announcement_5
 layout: post
-title: Named a 2025 Clarivate Highly Cited Researcher
+title: I was named a 2025 Clarivate Highly Cited Researcher
 date: 2025-11-12 # format 2015-11-07 16:11:00-0400
 inline: false
 related_posts: false

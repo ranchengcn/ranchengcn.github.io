@@ -2,7 +2,7 @@
 lang: en
 translation_key: announcement_3
 layout: post
-title: EvoGit wins the multi-agent track at AgentX
+title: EvoGit won the multi-agent track at AgentX
 date: 2025-08-07 # format 2015-11-07 16:11:00-0400
 inline: false
 related_posts: false
