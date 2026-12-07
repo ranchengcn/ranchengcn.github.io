@@ -2,7 +2,7 @@
 lang: en
 translation_key: announcement_4
 layout: post
-title: Paper on solution diversity selected for a NeurIPS 2025 Spotlight
+title: Our paper on solution diversity was selected for a NeurIPS 2025 Spotlight
 date: 2025-09-20 # format 2015-11-07 16:11:00-0400
 inline: false
 related_posts: false
