@@ -2,7 +2,7 @@
 lang: en
 translation_key: announcement_2
 layout: post
-title: I joined The Hong Kong Polytechnic University
+title: Joined The Hong Kong Polytechnic University
 date: 2024-12-16 # format 2015-11-07 16:11:00-0400
 inline: false
 related_posts: false
